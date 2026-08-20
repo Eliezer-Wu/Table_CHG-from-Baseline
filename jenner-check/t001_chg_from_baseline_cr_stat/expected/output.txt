@@ -1,0 +1,13 @@
+
+  Obs  AVISITN    AVISIT  PARAMN        param   _NAME_              _
+    1        0  Baseline       0  Temperature  NX       6
+    2        0  Baseline       0  Temperature  MEANSTD  36.45 (0.105)
+    3        0  Baseline       0  Temperature  MEDIANX  36.45
+    4        0  Baseline       0  Temperature  RANGE    36.3, 36.6
+
+  Obs  AVISITN  AVISIT  PARAMN        param   _NAME_             _
+    1        2  Week2        2  Temperature  NX       6
+    2        2  Week2        2  Temperature  MEANSTD  0.47 (0.308)
+    3        2  Week2        2  Temperature  MEDIANX  0.45
+    4        2  Week2        2  Temperature  RANGE    0.1, 0.8
+

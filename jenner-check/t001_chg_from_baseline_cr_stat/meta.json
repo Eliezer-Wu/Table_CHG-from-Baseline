@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_chg_from_baseline_cr_stat",
+  "source_file": "CHG from Baseline 20220703.sas",
+  "source_blob_sha": "329a6b6107b9b32fd218e465512eef0b9175c0d5",
+  "source_commit": "8430e033e2227efbc56c108cd5458474785a0e48",
+  "notes": "Builds change-from-baseline vital-signs summary stats (N, Mean(SD), Median, Range) via the script's inline %CR_STAT macro; the two external ADaM libname reads (ADS12.ADSL, ADS12.ADVS) were replaced with small inline mock ADSL/ADVS datasets carrying the same variable shape (USUBJID, TRT01A, PARAMCD, AVAL, CHG, ABLFL, AVISIT, ADY, ANL01FL); all macro/data-step logic is unmodified from the source script."
+}
