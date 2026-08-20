@@ -1,0 +1,191 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ADaM_ADSL
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote ADaM_ADSL (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ADaM_ADVS
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote ADaM_ADVS (12 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+0 0
+NOTE: DATA pop
+
+
+NOTE: Read 6 rows from ADaM_ADSL.
+NOTE: Wrote pop (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset N has 2 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA _NULL_
+
+
+NOTE: Read 2 rows from N.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+3 3
+NOTE: DATA VS01
+
+
+NOTE: Read 12 rows from ADaM_ADVS.
+NOTE: Wrote VS01 (12 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DECIMAL
+
+
+NOTE: Read 12 rows from VS01.
+NOTE: Wrote DECIMAL (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=DECIMAL
+
+NOTE: Read 12 rows from .
+NOTE: Wrote  (12 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=DECIMAL
+
+NOTE: 11 duplicate observations were deleted.
+NOTE: Read 12 rows from .
+NOTE: Wrote  (1 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table VS02 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=VS02
+
+NOTE: Read 12 rows from VS02.
+NOTE: Wrote VS02 (12 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA LAST
+
+
+NOTE: Read 12 rows from VS02.
+NOTE: Wrote LAST (12 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=LAST
+
+NOTE: Read 12 rows from .
+NOTE: Wrote  (12 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA LAST2
+
+
+NOTE: Read 12 rows from LAST.
+NOTE: Wrote LAST2 (12 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=LAST2
+
+NOTE: Read 12 rows from .
+NOTE: Wrote  (12 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA VS03
+
+
+NOTE: Read 12 rows from VS02.
+NOTE: Read 12 rows from LAST2.
+NOTE: Wrote VS03 (24 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset BASE01 has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA BASE02
+
+
+NOTE: Read 1 rows from BASE01.
+NOTE: Wrote BASE02 (1 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=BASE02
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_48e9926237ff4a21b4a9be1256607e50/work/fb2a517c-d5ac-408c-b2ed-15471593475a/base02_t.avro.
+NOTE: PROC MEANS
+NOTE: Output dataset WEEK01 has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA WEEK02
+
+
+NOTE: Read 1 rows from WEEK01.
+NOTE: Wrote WEEK02 (1 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=WEEK02
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_48e9926237ff4a21b4a9be1256607e50/work/fb2a517c-d5ac-408c-b2ed-15471593475a/week02_t.avro.
+NOTE: PROC MEANS
+NOTE: Output dataset LAST01 has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA LAST02
+
+
+NOTE: Read 1 rows from LAST01.
+NOTE: Wrote LAST02 (1 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=LAST02
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_48e9926237ff4a21b4a9be1256607e50/work/fb2a517c-d5ac-408c-b2ed-15471593475a/last02_t.avro.
+NOTE: PROC MEANS
+NOTE: Output dataset WEEKCHG01 has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA WEEKCHG02
+
+
+NOTE: Read 1 rows from WEEKCHG01.
+NOTE: Wrote WEEKCHG02 (1 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=WEEKCHG02
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_48e9926237ff4a21b4a9be1256607e50/work/fb2a517c-d5ac-408c-b2ed-15471593475a/weekchg02_t.avro.
+NOTE: PROC MEANS
+NOTE: Output dataset LASTCHG01 has 1 observations and 14 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA LASTCHG02
+
+
+NOTE: Read 1 rows from LASTCHG01.
+NOTE: Wrote LASTCHG02 (1 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=LASTCHG02
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_48e9926237ff4a21b4a9be1256607e50/work/fb2a517c-d5ac-408c-b2ed-15471593475a/lastchg02_t.avro.
+NOTE: PROC PRINT data=BASE02_T
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: PROC PRINT data=WEEKCHG02_T
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables

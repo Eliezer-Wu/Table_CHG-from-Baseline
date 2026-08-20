@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T16:10:00Z",
+  "_captured_run_id": "r_48e9926237ff4a21b4a9be1256607e50",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ADaM_ADVS (12 rows, 12 columns).",
+    "NOTE: Wrote VS03 (24 rows, 15 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC TRANSPOSE data=WEEKCHG02"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
